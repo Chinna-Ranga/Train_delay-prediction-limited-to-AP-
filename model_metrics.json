@@ -1,0 +1,60 @@
+{
+  "scope": "Andhra Pradesh station-code boundary",
+  "train_rows": 64598,
+  "test_rows": 16885,
+  "train_period": [
+    "2024-09-01",
+    "2024-09-24"
+  ],
+  "test_period": [
+    "2024-09-25",
+    "2024-09-30"
+  ],
+  "stations": 202,
+  "trains_in_schedule": 716,
+  "trains_observed_training": 715,
+  "trains_observed_test": 593,
+  "trains_all_observed_AP_stops_within_15m": 51,
+  "trains_all_observed_AP_stops_exact_on_time": 27,
+  "classifier_test": {
+    "accuracy": 0.816108972460764,
+    "precision": 0.7981220657276995,
+    "recall": 0.7483669412098836,
+    "f1": 0.7724441187248077,
+    "roc_auc": 0.8972823629189003,
+    "confusion_matrix": [
+      [
+        8510,
+        1333
+      ],
+      [
+        1772,
+        5270
+      ]
+    ]
+  },
+  "target_definition": "1 = arrival delay >15 minutes; 0 = arrival delay <=15 minutes",
+  "warning": "Single-month September 2024 dataset; prototype evaluation only. Previous-station features are previous AP stop, not necessarily immediately preceding physical stop.",
+  "regression_test": {
+    "arrival": {
+      "MAE_minutes": 14.779,
+      "RMSE_minutes": 34.702,
+      "R2": 0.7057
+    },
+    "departure": {
+      "target": "departure delay derived from scheduled/actual clock times, modulo 24 hours",
+      "training_rows": 64592,
+      "test_rows": 16885,
+      "MAE_minutes": 14.747,
+      "RMSE_minutes": 34.379,
+      "R2": 0.7109
+    }
+  },
+  "data_quality_notes": [
+    "The supplied dep_delay column is an exact duplicate of arr_delay in all training and test rows.",
+    "Departure regression target was therefore derived from scheduled and actual departure clock times using modulo-24-hour difference.",
+    "Six training records with supplied delay >24 hours were excluded from departure-regressor fitting because clock-only fields cannot recover multi-day elapsed delay.",
+    "Departure estimates are provisional; source timestamps do not contain a separate actual departure date."
+  ],
+  "deployment_scope": "AP station target rows only; historical September 2024 prototype"
+}

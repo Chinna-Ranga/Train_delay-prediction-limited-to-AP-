@@ -1,0 +1,52 @@
+train,train_name,ap_stops_observed,ap_station_records,mean_arrival_delay_min,max_arrival_delay_min,on_time_within_15m_pct,all_ap_observed_stops_within_15m,all_ap_observed_stops_exact_on_time
+3245,Dnr Smvb Special,2,4,0.0,0.0,100.0,True,True
+3260,Smvb Dnr Special,2,2,0.0,0.0,100.0,True,True
+6163,Ed-ngp Tod Special,4,4,0.0,0.0,100.0,True,True
+6164,Ngp-ed Exp Special,4,4,0.0,0.0,100.0,True,True
+6242,Sct-mys Special Express,1,2,5.5,11.0,100.0,True,False
+7015,Sc-tpj,8,8,0.25,2.0,100.0,True,False
+7119,Sc-qln,11,11,0.0,0.0,100.0,True,True
+7325,Klbg-ubl One Way Exp Special,2,2,0.0,0.0,100.0,True,True
+7631,Hyb Ns Special,7,7,0.0,0.0,100.0,True,True
+12194,Jbp Ypr Express,5,15,0.0,0.0,100.0,True,True
+12251,Wainganga Express,4,16,4.6875,15.0,100.0,True,False
+12389,Gaya Mas Express,3,15,0.6666666666666666,7.0,100.0,True,False
+12433,Mas Nzm Rajdhani,1,8,1.0,5.0,100.0,True,False
+12644,Swrn Jaynti Express,5,15,0.0,0.0,100.0,True,True
+12665,Hwh Cape Sf Express,6,24,0.5833333333333334,6.0,100.0,True,False
+12713,Satavahana Express,1,18,0.7222222222222222,4.0,100.0,True,False
+12968,Jp Chennai Express,3,27,1.1851851851851851,9.0,100.0,True,False
+15023,Gkp Ypr Express,3,12,0.0,0.0,100.0,True,True
+16531,Aii Sbc G Nawaj,4,20,0.95,13.0,100.0,True,False
+16533,Bgkt-sbc Express,4,16,0.0,0.0,100.0,True,True
+16566,Maq Ypr Express,1,4,0.0,0.0,100.0,True,True
+16613,Rjt Cbe Express,7,35,1.9428571428571428,12.0,100.0,True,False
+17028,Hundry Express,1,28,1.1428571428571428,14.0,100.0,True,False
+17313,Ubl Mas Express,3,9,1.3333333333333333,7.0,100.0,True,False
+17621,Awb Tpty Express,9,18,0.0,0.0,100.0,True,True
+18418,Gnpr Puri Special,1,30,1.6,14.0,100.0,True,False
+18504,Snsi Vskp Express,8,32,0.0,0.0,100.0,True,True
+19713,Jp Krnt Express,1,2,0.0,0.0,100.0,True,True
+19714,Krnt Jp Express,1,5,2.0,6.0,100.0,True,False
+20841,Vande Bharat Express,4,88,1.9204545454545452,14.0,100.0,True,False
+20842,Vande Bharat Express,4,96,0.6875,8.0,100.0,True,False
+20920,Eknr Mas Sf Express,3,12,1.3333333333333333,8.0,100.0,True,False
+20954,Adi Mas Sfast,8,24,1.0416666666666667,12.0,100.0,True,False
+22135,Mys Ru Express,1,4,0.0,0.0,100.0,True,True
+22354,Humsafar Express,2,8,1.0,6.0,100.0,True,False
+22536,Bsbs Rmm Express,5,20,0.0,0.0,100.0,True,True
+22604,Vm Kgp Sf Express,6,24,1.0833333333333333,10.0,100.0,True,False
+22611,Mas Njp Sf Express,7,28,2.25,11.0,100.0,True,False
+22646,Ahilyanagari Express,6,12,0.0,0.0,100.0,True,True
+22688,Bsb Mys Express,3,12,0.0,0.0,100.0,True,True
+22809,Vskp Sf Express,4,4,0.0,0.0,100.0,True,True
+22816,Ers Bsp Sf Express,2,6,1.8333333333333333,11.0,100.0,True,False
+22834,Bbs Humsafar,11,33,0.9696969696969696,14.0,100.0,True,False
+22838,Dharti Aaba Express,9,18,0.0,0.0,100.0,True,True
+22853,Shm Vskp Sf Express,5,20,0.0,0.0,100.0,True,True
+22856,Tpty Src Sf Express,8,8,0.0,0.0,100.0,True,True
+22863,Smvb Sf Ac Express,3,12,0.0,0.0,100.0,True,True
+22873,Dgha Vskp Sf Express,3,9,0.0,0.0,100.0,True,True
+22881,Pune Bbs Sf Express,4,16,0.0,0.0,100.0,True,True
+22920,Adi Mas Humsafar,2,10,0.2,2.0,100.0,True,False
+22973,Gimb Puri Sup,3,12,0.0,0.0,100.0,True,True
